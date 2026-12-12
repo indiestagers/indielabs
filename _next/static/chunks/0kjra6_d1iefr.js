@@ -1,1 +1,0 @@
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,42910,o=>{"use strict";o.s(["default",0,class{constructor(){throw Error("voice-calls-off")}}])}]);
